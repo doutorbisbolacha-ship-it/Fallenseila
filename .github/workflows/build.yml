@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Extrair o zip
-        run: unzip -o mechanical-ascension-core-forge-1.21.1.zip -d projeto
+        run: unzip -o eternal-overloaded-forge-1.21.1.zip -d projeto
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -25,6 +25,6 @@ jobs:
           ./gradlew build --no-daemon --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: mod-jar
-          path: projeto/build/libs/mechanicalascensioncore-1.0.0.jar
+          name: eternal-overloaded
+          path: projeto/build/libs/eternaloverloaded-1.0.0.jar
           if-no-files-found: error
